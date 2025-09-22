@@ -1,7 +1,5 @@
 # Migration Guide: StackExchange.Redis to Valkey Glide 
 
-# DRAFT
-
 ## Overview
 
 The Valkey.Glide C# library is designed to be generally compatible with the popular StackExchange.Redis library v2.8.58, making migration straightforward for developers. This guide will help you quickly transition your existing Redis applications to use Valkey with minimal code changes.
