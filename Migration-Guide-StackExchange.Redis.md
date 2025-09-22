@@ -160,34 +160,186 @@ After completing the migration steps:
 4. **Monitor performance** to confirm there are no unexpected changes
 
 ## Compatible Commands
-The following Commands are currently supported and are fully compatible[^1]
+The following Commands are currently supported and are fully compatible<sup><a href="#footnote-1">1</a></sup>:
 
-| | | |
-|---|---|---|
-| ExecuteAsync | CustomCommand | Exec |
-| KeyMoveAsync | KeyCopyAsync | KeyDeleteAsync |
-| KeyUnlinkAsync | KeyExistsAsync | KeyExpireAsync |
-| KeyTimeToLiveAsync | KeyTypeAsync | KeyRenameAsync |
-| KeyRenameNXAsync | KeyPersistAsync | KeyDumpAsync |
-| KeyRestoreAsync | KeyRestoreDateTimeAsync | KeyTouchAsync |
-| HashGetAsync | HashGetAllAsync | HashSetAsync |
-| HashDeleteAsync | HashExistsAsync | HashLengthAsync |
-| HashStringLengthAsync | HashValuesAsync | HashRandomFieldAsync |
-| HashRandomFieldsAsync | HashRandomFieldsWithValuesAsync | ListLeftPopAsync |
-| ListLeftPushAsync | ListRightPushAsync | ListRightPopAsync |
-| ListLengthAsync | ListRemoveAsync | ListTrimAsync |
-| ListRangeAsync | Info | EchoAsync |
-| PingAsync | SetAddAsync | SetRemoveAsync |
-| SetMembersAsync | SetLengthAsync | SetIntersectionLengthAsync |
-| SetPopAsync | SetUnionAsync | SetIntersectAsync |
-| SetDifferenceAsync | SetUnionStoreAsync | SetIntersectStoreAsync |
-| SetDifferenceStoreAsync | SortedSetAddAsync | SortedSetRemoveAsync |
-| SortedSetLengthAsync | SortedSetCardAsync | SortedSetCountAsync |
-| SortedSetRangeByRankAsync | SortedSetRangeByRankWithScoresAsync | SortedSetRangeByScoreAsync |
-| SortedSetRangeByScoreWithScoresAsync | SortedSetRangeByValueAsync | StringSetAsync |
-| StringGetAsync | StringGetRangeAsync | StringSetRangeAsync |
-| StringLengthAsync | StringAppendAsync | StringDecrementAsync |
-| StringIncrementAsync | | |
+<details>
+  <summary><strong>Connection Management</strong></summary>
+  <ul>
+    <li>ClientGetNameAsync</li>
+    <li>ClientIdAsync</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>Generic Commands — Base</strong></summary>
+  <ul>
+    <li>KeyDeleteAsync</li>
+    <li>KeyUnlinkAsync</li>
+    <li>KeyExistsAsync</li>
+    <li>KeyExpireAsync</li>
+    <li>KeyTimeToLiveAsync</li>
+    <li>KeyTypeAsync</li>
+    <li>KeyRenameAsync</li>
+    <li>KeyRenameNXAsync</li>
+    <li>KeyPersistAsync</li>
+    <li>KeyDumpAsync</li>
+    <li>KeyRestoreAsync</li>
+    <li>KeyRestoreDateTimeAsync</li>
+    <li>KeyTouchAsync</li>
+    <li>KeyCopyAsync</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>Generic Commands — Standalone</strong></summary>
+  <ul>
+    <li>CustomCommand</li>
+    <li>Exec</li>
+    <li>KeyMoveAsync</li>
+    <li>KeyCopyAsync</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>Generic Commands — Cluster</strong></summary>
+  <ul>
+    <li>CustomCommand</li>
+    <li>Exec</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>Hash Commands</strong></summary>
+  <ul>
+    <li>HashGetAsync</li>
+    <li>HashGetAllAsync</li>
+    <li>HashSetAsync</li>
+    <li>HashDeleteAsync</li>
+    <li>HashExistsAsync</li>
+    <li>HashIncrementAsync</li>
+    <li>HashKeysAsync</li>
+    <li>HashLengthAsync</li>
+    <li>HashScanAsync</li>
+    <li>HashScanNoValuesAsync</li>
+    <li>HashStringLengthAsync</li>
+    <li>HashValuesAsync</li>
+    <li>HashRandomFieldAsync</li>
+    <li>HashRandomFieldsAsync</li>
+    <li>HashRandomFieldsWithValuesAsync</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>List Commands</strong></summary>
+  <ul>
+    <li>ListLeftPopAsync</li>
+    <li>ListLeftPushAsync</li>
+    <li>ListRightPushAsync</li>
+    <li>ListRightPopAsync</li>
+    <li>ListLengthAsync</li>
+    <li>ListRemoveAsync</li>
+    <li>ListTrimAsync</li>
+    <li>ListRangeAsync</li>
+    <li>ListGetByIndexAsync</li>
+    <li>ListInsertAfterAsync</li>
+    <li>ListInsertBeforeAsync</li>
+    <li>ListMoveAsync</li>
+    <li>ListPositionAsync</li>
+    <li>ListPositionsAsync</li>
+    <li>ListSetByIndexAsync</li>
+    <li>ListBlockingLeftPopAsync</li>
+    <li>ListBlockingRightPopAsync</li>
+    <li>ListBlockingMoveAsync</li>
+    <li>ListBlockingPopAsync</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>Server Management</strong></summary>
+  <ul>
+    <li>Info</li>
+    <li>EchoAsync</li>
+    <li>PingAsync</li>
+    <li>SelectAsync</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>Set Commands</strong></summary>
+  <ul>
+    <li>SetAddAsync</li>
+    <li>SetRemoveAsync</li>
+    <li>SetMembersAsync</li>
+    <li>SetLengthAsync</li>
+    <li>SetIntersectionLengthAsync</li>
+    <li>SetPopAsync</li>
+    <li>SetUnionAsync</li>
+    <li>SetIntersectAsync</li>
+    <li>SetDifferenceAsync</li>
+    <li>SetUnionStoreAsync</li>
+    <li>SetIntersectStoreAsync</li>
+    <li>SetDifferenceStoreAsync</li>
+    <li>SetContainsAsync</li>
+    <li>SetRandomMemberAsync</li>
+    <li>SetRandomMembersAsync</li>
+    <li>SetMoveAsync</li>
+    <li>SetScanAsync</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>Sorted Set Commands</strong></summary>
+  <ul>
+    <li>SortedSetAddAsync</li>
+    <li>SortedSetRemoveAsync</li>
+    <li>SortedSetLengthAsync</li>
+    <li>SortedSetCardAsync</li>
+    <li>SortedSetCountAsync</li>
+    <li>SortedSetRangeByRankAsync</li>
+    <li>SortedSetRangeByRankWithScoresAsync</li>
+    <li>SortedSetRangeByScoreAsync</li>
+    <li>SortedSetRangeByScoreWithScoresAsync</li>
+    <li>SortedSetRangeByValueAsync</li>
+    <li>SortedSetBlockingPopAsync</li>
+    <li>SortedSetCombineAsync</li>
+    <li>SortedSetCombineWithScoresAsync</li>
+    <li>SortedSetCombineAndStoreAsync</li>
+    <li>SortedSetIncrementAsync</li>
+    <li>SortedSetIntersectionLengthAsync</li>
+    <li>SortedSetLengthByValueAsync</li>
+    <li>SortedSetPopAsync</li>
+    <li>SortedSetRandomMemberAsync</li>
+    <li>SortedSetRandomMembersAsync</li>
+    <li>SortedSetRandomMembersWithScoresAsync</li>
+    <li>SortedSetRangeAndStoreAsync</li>
+    <li>SortedSetRankAsync</li>
+    <li>SortedSetRemoveRangeByValueAsync</li>
+    <li>SortedSetRemoveRangeByRankAsync</li>
+    <li>SortedSetRemoveRangeByScoreAsync</li>
+    <li>SortedSetScanAsync</li>
+    <li>SortedSetScoreAsync</li>
+    <li>SortedSetScoresAsync</li>
+  </ul>
+</details>
+
+<details>
+  <summary><strong>String Commands</strong></summary>
+  <ul>
+    <li>StringSetAsync</li>
+    <li>StringGetAsync</li>
+    <li>StringGetRangeAsync</li>
+    <li>StringSetRangeAsync</li>
+    <li>StringLengthAsync</li>
+    <li>StringAppendAsync</li>
+    <li>StringDecrementAsync</li>
+    <li>StringIncrementAsync</li>
+    <li>StringGetDeleteAsync</li>
+    <li>StringGetSetExpiryAsync</li>
+    <li>StringLongestCommonSubsequenceAsync</li>
+    <li>StringLongestCommonSubsequenceLengthAsync</li>
+    <li>StringLongestCommonSubsequenceWithMatchesAsync</li>
+  </ul>
+</details>
 
 ## Troubleshooting
 
@@ -209,13 +361,13 @@ Migrating from StackExchange.Redis to Valkey.Glide is designed to be a straightf
 
 The two-step migration process (package update + namespace change) should handle the majority of use cases with minimal code changes required.
 
----
+<!-- ---
 ## TODO:
 * Describe which parameters are removed from configuration options and from connection string. List which new parameters added.
 
 * SER automatically pipelines all async API, while GLIDE - don’t.
 
-* Exception handling - exception mapping SER <-> GLIDE. TBD - do we need to rename our exceptions and/or change namespace?
+* Exception handling - exception mapping SER <-> GLIDE. TBD - do we need to rename our exceptions and/or change namespace? -->
 
 ---
-[^1]: `CommandFlags` values other than `CommandFlags.None` are not currently supported and will throw an error if used.
+<a name="footnote-1">1</a>: `CommandFlags` values other than `CommandFlags.None` are not currently supported and will throw an error if used.
