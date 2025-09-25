@@ -1,5 +1,5 @@
-| cmd type                 | .NET             |
-| ------------------------ | ---------------- |
+| cmd type                  | .NET              |
+| ------------------------- | ----------------- |
 | ping                      | Done              |
 | info                      | Done              |
 | Config get                | Not started       |
@@ -12,11 +12,11 @@
 | decr                      | Done              |
 | decrby                    | Done              |
 | del                       | Done              |
-| select                    | Not started       |
-| client ID                 | Not started       |
+| select                    | Done              |
+| client ID                 | Done              |
 | multi                     | Not started       |
 | exec                      | Not started       |
-| client getname            | Not started       |
+| client getname            | Done              |
 | auth                      | API not required  |
 | set                       | Done (no opts)    |
 | mset                      | Done              |
