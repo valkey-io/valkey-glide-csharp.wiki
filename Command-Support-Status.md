@@ -218,7 +218,7 @@
 | georadiusbymember_ro      | Deprecated        |
 | sunsubscribe              | Not started       |
 | zunion                    | Done              |
-| sortstore                 | Not started       |
+| sortstore                 | Done              |
 | sort_ro                   | Done              |
 | fcall_ro                  | Not started       |
 | lmpop                     | Done              |
