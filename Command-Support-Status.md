@@ -2,10 +2,10 @@
 | ------------------------- | ----------------- |
 | ping                      | Done              |
 | info                      | Done              |
-| Config get                | Not started       |
-| Config set                | Not started       |
-| Config rewrite            | Not started       |
-| Config resetstat          | Not started       |
+| Config get                | Done              |
+| Config set                | Done              |
+| Config rewrite            | Done              |
+| Config resetstat          | Done              |
 | incrby                    | Done              |
 | incr                      | Done              |
 | incrbyfloat               | Done              |
@@ -39,9 +39,9 @@
 | hincrby                   | Done              |
 | hincrbyfloat              | Done              |
 | expire                    | Done              |
-| pexpireat                 | Not started       |
-| pexpire                   | Not started       |
-| expireat                  | Not started       |
+| pexpireat                 | Done              |
+| pexpire                   | Done              |
+| expireat                  | Done              |
 | lpush                     | Done              |
 | lpop                      | Done              |
 | rpush                     | Done              |
@@ -51,7 +51,7 @@
 | lrem                      | Done              |
 | ltrim                     | Done              |
 | lrange                    | Done              |
-| unlink                    | Not started       |
+| unlink                    | Done              |
 | ttl                       | Done              |
 | publish                   | Not started       |
 | subscribe                 | Not started       |
@@ -61,7 +61,7 @@
 | script exists             | Not started       |
 | script flush              | Not started       |
 | script kill               | Not started       |
-| scan                      | Not started       |
+| scan                      | Done              |
 | zrangebyscore             | deprecated        |
 | zremrangebyscore          | Done              |
 | setnx                     | deprecated        |
@@ -78,18 +78,18 @@
 | brpop                     | Done              |
 | zremrangebyrank           | Done              |
 | psetex                    | deprecated        |
-| flushall                  | Not started       |
+| flushall                  | Done              |
 | sscan                     | Done              |
-| flushdb                   | Not started       |
+| flushdb                   | Done              |
 | xadd                      | Not started       |
 | hlen                      | Done              |
 | hsetnx                    | Done              |
 | zrevrangebyscore          | deprecated        |
 | watch                     | Not started       |
 | sismember                 | Done              |
-| pttl                      | Not started       |
+| pttl                      | Done              |
 | zscore                    | Done              |
-| dbsize                    | Not started       |
+| dbsize                    | Done              |
 | zrevrange                 | deprecated        |
 | hscan                     | Done              |
 | unwatch                   | Not started       |
@@ -97,7 +97,7 @@
 | xread                     | Not started       |
 | readwrite                 | API not required  |
 | zcount                    | Done              |
-| time                      | Not started       |
+| time                      | Done              |
 | append                    | Done              |
 | rename                    | Done              |
 | lindex                    | Done              |
@@ -114,11 +114,11 @@
 | blpop                     | Done              |
 | zscan                     | Done              |
 | xreadgroup                | Not started       |
-| pfadd                     | Not started       |
-| renamenx                  | Not started       |
+| pfadd                     | Done              |
+| renamenx                  | Done              |
 | zpopmin                   | Done              |
-| pfcount                   | Not started       |
-| wait                      | Not started       |
+| pfcount                   | Done              |
+| wait                      | Done              |
 | spop                      | Done              |
 | restore                   | Done              |
 | hvals                     | Done              |
@@ -127,10 +127,10 @@
 | zrank                     | Done              |
 | zinterstore               | Done              |
 | xack                      | Not started       |
-| object encoding           | Not started       |
-| object freq               | Not started       |
-| object idletime           | Not started       |
-| object refcount           | Not started       |
+| object encoding           | Done              |
+| object freq               | Done              |
+| object idletime           | Done              |
+| object refcount           | Done              |
 | spublish                  | Not started       |
 | ssubscribe                | Not started       |
 | zrevrank                  | Done              |
@@ -145,7 +145,7 @@
 | xclaim                    | Not started       |
 | bitfield                  | Not started       |
 | getrange                  | Done              |
-| randomkey                 | Not started       |
+| randomkey                 | Done              |
 | srandmember               | Done              |
 | dump                      | Done              |
 | xinfo consumers           | Not started       |
@@ -163,8 +163,8 @@
 | xrevrange                 | Not started       |
 | bzpopmin                  | Done              |
 | rpushx                    | Done              |
-| sort                      | Not started       |
-| geoadd                    | Not started       |
+| sort                      | Done              |
+| geoadd                    | Done              |
 | zrangebylex               | deprecated        |
 | getbit                    | Not started       |
 | msetnx                    | Done              |
@@ -174,7 +174,7 @@
 | zpopmax                   | Done              |
 | georadius_ro              | Deprecated        |
 | georadius                 | Deprecated        |
-| pfmerge                   | Not started       |
+| pfmerge                   | Done              |
 | bitcount                  | Not started       |
 | sdiffstore                | Done              |
 | touch                     | Done              |
@@ -185,12 +185,12 @@
 | copy                      | Done              |
 | hrandfield                | Done              |
 | lpos                      | Done              |
-| geopos                    | Not started       |
+| geopos                    | Done              |
 | xautoclaim                | Not started       |
 | zmscore                   | Done              |
 | bitop                     | Not started       |
-| lastsave                  | Not started       |
-| geosearch                 | Not started       |
+| lastsave                  | Done              |
+| geosearch                 | Done              |
 | function delete           | Not started       |
 | function dump             | Not started       |
 | function flush            | Not started       |
@@ -206,12 +206,12 @@
 | fcall                     | Not started       |
 | zdiffstore                | Done              |
 | move                      | Done              |
-| geohash                   | Not started       |
+| geohash                   | Done              |
 | bitpos                    | Not started       |
 | substr                    | Deprecated        |
 | zdiff                     | Done              |
 | zrangestore               | Done              |
-| geodist                   | Not started       |
+| geodist                   | Done              |
 | georadiusbymember         | Deprecated        |
 | bzpopmax                  | Done              |
 | zinter                    | Done              |
@@ -219,17 +219,17 @@
 | sunsubscribe              | Not started       |
 | zunion                    | Done              |
 | sortstore                 | Not started       |
-| sort_ro                   | Not started       |
+| sort_ro                   | Done              |
 | fcall_ro                  | Not started       |
 | lmpop                     | Done              |
-| geosearchstore            | Not started       |
+| geosearchstore            | Done              |
 | zintercard                | Done              |
 | zmpop                     | Done              |
 | bzmpop                    | Done              |
 | lcs                       | Done              |
-| lolwut                    | Not started       |
-| expiretime                | Not started       |
-| pexpiretime               | Not started       |
+| lolwut                    | Done              |
+| expiretime                | Done              |
+| pexpiretime               | Done              |
 | hstrlen                   | Done              |
 | blmove                    | Done              |
 | blmpop                    | Done              |
