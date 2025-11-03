@@ -14,8 +14,8 @@
 | del                       | Done              |
 | select                    | Done              |
 | client ID                 | Done              |
-| multi                     | Not started       |
-| exec                      | Not started       |
+| multi                     | Done              |
+| exec                      | Done              |
 | client getname            | Done              |
 | auth                      | API not required  |
 | set                       | Done (no opts)    |
